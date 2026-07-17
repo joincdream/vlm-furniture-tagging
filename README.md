@@ -2,6 +2,7 @@
 
 본 프로젝트는 최신 Google Gemini API(`gemini-3.5-flash`) 모델과 신형 `google-genai` SDK를 활용하여 연출샷 내 가구 객체를 자동으로 탐지하고, 보유 중인 단품 SKU 카탈로그와 정밀 대조 및 평가 점수를 내리는 설명 가능한 AI(XAI) 데모 애플리케이션입니다.
 
+![images/screen-01.png](images/screen-01.png)
 ---
 
 ## 🌟 주요 기능
